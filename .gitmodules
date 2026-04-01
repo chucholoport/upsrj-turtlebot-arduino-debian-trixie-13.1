@@ -1,0 +1,8 @@
+[submodule "src/ros2_jazzy_ws"]
+	path = src/ros2_jazzy_ws
+	url = https://github.com/chucholoport/ros2_jazzy_ws
+	branch = develop
+[submodule "src/turtlebot"]
+	path = src/turtlebot
+	url = https://github.com/chucholoport/turtlebot
+	branch = develop
